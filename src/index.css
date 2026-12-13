@@ -1,0 +1,189 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #060913;
+    color: #f8fafc;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+@keyframes slideInLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-28px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes slideInRight {
+  0% {
+    opacity: 0;
+    transform: translateX(28px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(18px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes shimmerSweep {
+  0% {
+    transform: translateX(-140%) skewX(-22deg);
+  }
+  100% {
+    transform: translateX(240%) skewX(-22deg);
+  }
+}
+
+@keyframes pulseGlow {
+  0%,
+  100% {
+    box-shadow: 0 0 22px rgba(244, 63, 94, 0.45), 0 0 50px rgba(249, 115, 22, 0.22);
+  }
+  50% {
+    box-shadow: 0 0 36px rgba(244, 63, 94, 0.8), 0 0 78px rgba(249, 115, 22, 0.45);
+  }
+}
+
+@keyframes borderSweep {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes rainDropShimmer {
+  0% {
+    transform: translateY(-6px) translateX(2px);
+    opacity: 0.25;
+  }
+  50% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translateY(6px) translateX(-2px);
+    opacity: 0.25;
+  }
+}
+
+@keyframes sunFlarePulse {
+  0%,
+  100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 0.75;
+  }
+  50% {
+    transform: scale(1.22) rotate(12deg);
+    opacity: 1;
+  }
+}
+
+@keyframes floodlightBeacon {
+  0%,
+  100% {
+    opacity: 0.45;
+    filter: drop-shadow(0 0 4px rgba(56, 189, 248, 0.5));
+  }
+  50% {
+    opacity: 1;
+    filter: drop-shadow(0 0 10px rgba(56, 189, 248, 0.95));
+  }
+}
+
+@keyframes launchFlash {
+  0% {
+    opacity: 0;
+  }
+  35% {
+    opacity: 0.85;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.animate-slide-in-left {
+  animation: slideInLeft 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 0.5s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-shimmer-sweep {
+  animation: shimmerSweep 2.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 2.1s ease-in-out infinite;
+}
+
+.animate-border-sweep {
+  background-size: 200% 200%;
+  animation: borderSweep 3.2s ease infinite;
+}
+
+.animate-rain-shimmer {
+  animation: rainDropShimmer 1.3s linear infinite;
+}
+
+.animate-sun-pulse {
+  animation: sunFlarePulse 2.4s ease-in-out infinite;
+}
+
+.animate-floodlight-glow {
+  animation: floodlightBeacon 2s ease-in-out infinite;
+}
+
+.animate-launch-flash {
+  animation: launchFlash 0.32s ease-out forwards;
+}
+
+/* Custom sleek dark scrollbar for showroom lists */
+.showroom-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+.showroom-scroll::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.3);
+}
+.showroom-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 9999px;
+}
+.showroom-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(244, 63, 94, 0.6);
+}
